@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caravana Gitana</title>
+<meta name="description" content="Un viaje donde cada corazón es una estación. Poemas, dibujos, pinturas y tallas de Alex Echavarría Montoya, Lui dell Angelo y Andrés Montoya.">
+<link rel="canonical" href="https://andresxmontoya.github.io/caravana_gitana/">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="Caravana Gitana">
+<meta property="og:title" content="Caravana Gitana">
+<meta property="og:description" content="Un viaje donde cada corazón es una estación. Poemas, dibujos, pinturas y tallas de Alex Echavarría Montoya, Lui dell Angelo y Andrés Montoya.">
+<meta property="og:url" content="https://andresxmontoya.github.io/caravana_gitana/">
+<meta property="og:image" content="https://andresxmontoya.github.io/caravana_gitana/vista-previa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La caravana, dibujo de Lui dell Angelo: una carreta con músicos bajo la luna llena">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..500;1,8..60,300..400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--slate:#4f606d;--mist:#a5b6c0;--bone:#e7e2d4;--stone:#d0c7bc;--paper:#f4f1ea;--ink:#1f262c;--red:#b3322b;
+--disp:"Archivo",Helvetica,Arial,sans-serif;--body:"Source Serif 4",Georgia,serif;--g:max(20px,5vw)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--slate)}
+body{margin:0;background:var(--bone);color:var(--ink);font:400 17px/1.6 var(--body);overflow-x:clip}
+body.fijo{overflow:hidden}
+h1,h2,h3{font-family:var(--disp);font-weight:300;font-stretch:112%;line-height:1.05;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+p{margin:0;max-width:60ch}
+img{display:block;max-width:100%}
+a{color:inherit}
+section,footer{padding:clamp(56px,8vw,112px) var(--g)}
+.in{max-width:1240px;margin:0 auto}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;border:1px solid currentColor;background:none;color:inherit;font:400 17px/1.2 var(--disp);text-decoration:none;cursor:pointer}
+.b.f{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.b:hover{background:#fff2}.b.f:hover{background:#fff}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+#inicio{background:var(--slate);color:var(--paper);padding:0 var(--g) clamp(40px,5vw,72px);position:relative;overflow:hidden}
+nav{display:flex;gap:4px 26px;align-items:center;min-height:72px;font:400 16px/1 var(--disp);position:relative}
+nav a{text-decoration:none;padding:14px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,80px);align-items:center;position:relative}
+.hero h1{font-size:clamp(52px,8.6vw,124px);line-height:.92;letter-spacing:-.03em}
+.hero p{font-size:clamp(19px,1.8vw,24px);line-height:1.4;font-style:italic;font-weight:300;margin:clamp(18px,2.4vw,32px) 0 clamp(24px,3vw,40px);max-width:28ch}
+.acc{display:flex;flex-wrap:wrap;gap:12px}
+.hero figure{margin:0;justify-self:end}
+.hero img{width:auto;height:auto;max-height:min(76vh,760px);box-shadow:0 30px 60px -24px #1f262ccc;outline:10px solid var(--paper)}
+figcaption{font:italic 300 15px/1.4 var(--body);margin-top:12px}
+.hero figcaption{margin-top:22px}
+#rueda{position:absolute;width:min(120vw,1100px);left:-14vw;bottom:-46vw;color:var(--mist);opacity:.2;animation:gira 140s linear infinite;pointer-events:none}
+@keyframes gira{to{transform:rotate(360deg)}}
+
+#video h2{margin-bottom:14px}
+#video .in>div{display:grid;grid-template-columns:1fr 1fr;gap:20px 60px;align-items:end;margin-bottom:clamp(24px,3.5vw,44px)}
+video{display:block;width:100%;aspect-ratio:16/9;background:var(--bone);box-shadow:0 0 0 1px #1f262c22,0 26px 50px -30px #1f262c}
+
+.art{padding-bottom:clamp(44px,6vw,84px)}
+.art .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:center}
+.art .in img{max-height:440px;width:auto;height:auto}
+.art h3{font-size:clamp(36px,5.4vw,68px);margin-bottom:22px}
+.art .in p{font-size:clamp(17px,1.5vw,20px)}
+.art.d .in figure{order:2;justify-self:end}
+.art.d .in{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.art figure{margin:0}
+#alex{background:var(--mist)}#lui{background:var(--paper)}#andres{background:var(--stone)}
+#artistas{background:var(--mist);padding-bottom:0}
+.tira{margin:clamp(32px,4.5vw,60px) calc(-1*var(--g)) 0;position:relative}
+.tira ul{list-style:none;margin:0;padding:6px var(--g) 18px;display:flex;gap:clamp(18px,2.4vw,34px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--g);scrollbar-width:thin;scrollbar-color:#1f262c66 transparent}
+.tira li{flex:none;scroll-snap-align:start;max-width:calc(100vw - 2*var(--g) - 24px)}
+.tira button.o{display:block;border:0;padding:0;background:none;cursor:zoom-in}
+.tira li img{height:clamp(300px,34vw,420px);width:auto;max-width:100%;object-fit:contain;object-position:left bottom}
+.tira li span{display:block;font:italic 300 16px/1.4 var(--body);margin-top:10px}
+.fl{display:flex;gap:10px;padding:8px var(--g) 0}
+.fl button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.fl button:hover{background:var(--ink);color:var(--paper)}
+.fl svg{width:20px;height:20px}
+
+#el-libro{background:var(--slate);color:var(--paper)}
+#el-libro .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,96px);align-items:center}
+.tapa{display:flex;flex-direction:column;width:100%;max-width:440px;aspect-ratio:4/5;margin:0 auto;padding:7% 8%;border:0;background:var(--paper);color:var(--ink);cursor:pointer;text-align:center;container-type:inline-size;box-shadow:inset 14px 0 14px -12px #0004,0 34px 60px -26px #1f262c;transition:transform .35s}
+.tapa:hover{transform:translateY(-6px) rotate(-.6deg)}
+.tapa img{flex:1;min-height:0;width:100%;object-fit:contain}
+.tapa b{font:300 12cqw/1 var(--disp);font-stretch:112%;letter-spacing:-.015em;margin:5cqw 0 3cqw}
+.tapa i{font:italic 300 max(13px,3.6cqw)/1.4 var(--body)}
+#el-libro .in>div>p{margin:18px 0 26px}
+#est{list-style:none;margin:34px 0 0;padding:0;columns:1}
+#est button{display:grid;grid-template-columns:3.2em 1fr auto;gap:12px;align-items:center;width:100%;min-height:54px;padding:8px 0;border:0;border-top:1px solid #f4f1ea40;background:none;color:inherit;text-align:left;cursor:pointer;font:300 22px/1.2 var(--disp)}
+#est li:last-child button{border-bottom:1px solid #f4f1ea40}
+#est button span{font-size:18px;color:#cfd9df}
+#est button svg{width:18px;height:18px;opacity:.7;transition:transform .2s}
+#est button:hover{background:#ffffff12}#est button:hover svg{transform:translateX(5px)}
+
+.verso{background:var(--bone);text-align:center}
+.verso blockquote{font:300 clamp(30px,5.2vw,64px)/1.12 var(--disp);font-stretch:112%;letter-spacing:-.02em;margin:0 auto 20px;max-width:18ch;text-wrap:balance}
+.verso p{margin:0 auto;font-style:italic}
+footer{background:var(--slate);color:var(--paper);padding-block:clamp(40px,5vw,64px)}
+footer .in{display:grid;grid-template-columns:1fr 1fr;gap:24px 60px;align-items:end;font-size:16px}
+footer h2{font-size:32px;margin-bottom:12px}
+
+#libro-capa{position:fixed;inset:0;z-index:20;background:#2c343b;color:var(--paper);visibility:hidden}
+#libro-capa.on{visibility:visible}
+#libro-capa p{position:absolute;inset:0;display:grid;place-items:center;max-width:none;font-style:italic}
+#libro-capa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:var(--paper);color:var(--ink)}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;padding:14px max(14px,3vw) 22px}
+dialog img{width:100%;height:100%;object-fit:contain}
+dialog .b{justify-self:end;min-height:46px}
+dialog p{text-align:center;margin:0 auto;font-style:italic}
+@media(max-width:820px){
+ nav a:first-child{display:none}nav{min-height:60px;margin-bottom:10px}
+ .hero,.art .in,.art.d .in,#el-libro .in,#video .in>div,footer .in{grid-template-columns:minmax(0,1fr)}
+ .hero{gap:34px}.hero h1{font-size:clamp(52px,17vw,110px)}.hero figure{justify-self:center}.hero img{max-height:none;width:100%;max-width:460px;outline-width:7px}
+ .art.d .in figure{order:0;justify-self:start}
+ .art .in img{max-height:62vh}
+ #video .in>video{width:100vw;margin-left:calc(-1*var(--g));max-width:none}
+ .fl{display:none}
+ .acc .b{flex:1 1 150px;padding-inline:14px}
+ #rueda{width:170vw;left:-60vw;bottom:-60vw}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#rueda{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header id="inicio">
+  <svg id="rueda" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+  <div class="in">
+    <nav aria-label="Secciones"><a href="#inicio" style="margin-right:auto">Caravana Gitana</a><a href="#video">El video</a><a href="#artistas">Los artistas</a><a href="#el-libro">El libro</a></nav>
+    <div class="hero">
+      <div>
+        <h1>Caravana Gitana</h1>
+        <p>Un viaje donde cada corazón es una estación.</p>
+        <div class="acc"><button class="b f" type="button" data-libro>Abrir el libro</button><a class="b" href="#video">Ver el video</a></div>
+      </div>
+      <figure><img src="m/caravana.jpg" width="915" height="1200" alt="La caravana, dibujo de Lui dell Angelo: una carreta con músicos bajo la luna llena, entre árboles retorcidos"><figcaption>La caravana, de Lui dell Angelo</figcaption></figure>
+    </div>
+  </div>
+</header>
+<main>
+<section id="video"><div class="in">
+  <div><h2>Por qué viajan juntos</h2><p>Porque la madera, el lápiz, el color y la palabra pueden contar un mismo camino. El video lo cuenta en tres minutos y medio.</p></div>
+  <video id="v" src="video.mp4" poster="m/poster.jpg" controls playsinline preload="none" aria-label="Video de presentación de Caravana Gitana"></video>
+</div></section>
+
+<section id="artistas"><div class="in"><h2>En esta caravana viajan tres</h2></div></section>
+<section class="art" id="alex"><div class="in">
+  <figure><img src="m/p_ax.jpg" loading="lazy" alt="Retrato de Alex Echavarría Montoya con una máscara azul pintada sobre los ojos"><figcaption>Autorretrato con máscara pintada</figcaption></figure>
+  <div><h3>Alex Echavarría Montoya</h3><p>Artista de múltiples facetas: actor de teatro, escultor, pintor y músico. Desarrolló su trabajo en Canarias, España. Talla en madera y hace de su propio rostro una máscara.</p></div>
+</div><div class="tira" data-a="ax"></div></section>
+<section class="art d" id="lui"><div class="in">
+  <figure><img src="m/p_an.jpg" loading="lazy" alt="Retrato de Lui dell Angelo, con boina negra y barba blanca"></figure>
+  <div><h3>Lui dell Angelo</h3><p>Artista polifacético: pintor, escultor y tenor, con estudios en Estados Unidos e Italia. Firma su obra como Angelo Gypsyart. Dibuja y pinta los rostros de la caravana y escribe poemas.</p></div>
+</div><div class="tira" data-a="an"></div></section>
+<section class="art" id="andres"><div class="in">
+  <figure><img src="m/p_am.jpg" loading="lazy" alt="Retrato de Andrés Montoya en azul y magenta"></figure>
+  <div><h3>Andrés Montoya</h3><p>Músico, poeta y pintor. Guitarrista, amante profundo del flamenco y del cante jondo. Pinta retratos de músicos y pintores errantes, y figuras en transformación. La bulería que suena en el libro es suya.</p></div>
+</div><div class="tira" data-a="am"></div></section>
+
+<section id="el-libro"><div class="in">
+  <button class="tapa" type="button" data-libro aria-label="Abrir el libro Caravana Gitana"><img src="m/morente.jpg" loading="lazy" alt=""><b>Caravana Gitana</b><i>Poemas, dibujos, pinturas y tallas</i></button>
+  <div><h2>Nueve estaciones para hojear</h2><p>El libro completo, página a página, con la guitarra de Andrés Montoya de fondo. Empieza por la portada o entra en la estación que quieras.</p>
+  <button class="b f" type="button" data-libro>Abrir el libro</button>
+  <ol id="est"></ol></div>
+</div></section>
+<section class="verso"><blockquote>Mientras haya una estrella en el cielo habrá gitanos en el mundo.</blockquote><p>Del poema «Calé»</p></section>
+</main>
+<footer><div class="in">
+  <div><h2>Caravana Gitana</h2><p>Alex Echavarría Montoya, Lui dell Angelo y Andrés Montoya.</p></div>
+  <p>Poemas de Lui dell Angelo y Andrés Montoya. Música: «Ejercicios de bulerías», guitarra de Andrés Montoya. © De los textos y las obras, sus autores. 2026.</p>
+</div></footer>
+<div id="libro-capa" role="dialog" aria-modal="true" aria-label="Libro Caravana Gitana" inert><p>Abriendo el libro…</p></div>
+<dialog id="obra"><button class="b" type="button" autofocus>Cerrar</button><img alt=""><p></p></dialog>
+<script>
+{
+const $=i=>document.getElementById(i);
+/* obras: archivo, título, ancho y alto */
+const OBRAS={
+ ax:['Alex Echavarría Montoya',[['x08','El abrazo',720,900],['x14','Corrida',886,900],['x02','Replegado',720,900],['x07','Dos llamas',720,900],['x09','Dos hombres',740,900],['x11','Cabeza de animal',900,877],['x10','Bestiario',900,337]]],
+ an:['Lui dell Angelo',[['leon','El león',731,900],['maria','La María Gitana con el Niño',652,900],['arbol','El hombre árbol',546,900],['a07','La madre y la rueda',657,900],['a08','El padre y la rueda',672,900],['morente','Morente',923,1200],['a04','El patriarca',522,900]]],
+ am:['Andrés Montoya',[['n_bowie1','Bowie I',806,900],['n_gallo1','Gallo',900,858],['n_vangogh','Van Gogh',718,900],['n_atahualpa','Atahualpa',884,900],['n_retrato','Retrato',810,900],['n_mercedes','Mercedes',900,900],['n_judio','El rezo',894,900],['n_bowie2','Bowie II',711,900],['rueda','La bandera gitana',900,665]]]};
+const EST=[['I','Raíz'],['II','La fragua'],['III','Sangre'],['IV','Luna morena'],['V','El cante'],['VI','Compañeros de viaje'],['VII','Plegaria'],['VIII','Metamorfosis'],['IX','Florecer']];
+const fle=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="${d<0?'M20 12H4m7-7-7 7 7 7':'M4 12h16m-7-7 7 7-7 7'}"/></svg>`;
+
+/* rueda de dieciséis radios */
+$('rueda').innerHTML=`<g fill="none" stroke="currentColor"><circle r="94" stroke-width="7"/><circle r="84" stroke-width="1"/><circle r="15" stroke-width="6"/>${[...Array(16)].map((_,i)=>`<path d="M0-18V-86" stroke-width="3.4" transform="rotate(${i*22.5})"/>`).join('')}</g>`;
+
+document.querySelectorAll('.tira').forEach(t=>{
+  const [autor,ob]=OBRAS[t.dataset.a];
+  t.innerHTML=`<ul tabindex="0" aria-label="Obras de ${autor}">${ob.map(([k,n,w,h])=>`<li><button class="o" type="button" data-k="${k}" aria-label="Ver «${n}» en grande"><img src="m/${k}.jpg" width="${w}" height="${h}" loading="lazy" alt="${n}, de ${autor}"></button><span>${n}</span></li>`).join('')}</ul><div class="fl"><button type="button" aria-label="Obras anteriores">${fle(-1)}</button><button type="button" aria-label="Obras siguientes">${fle(1)}</button></div>`;
+  const ul=t.firstChild,mv=d=>ul.scrollBy({left:d*ul.clientWidth*.7,behavior:'smooth'});
+  const [a,b]=t.querySelectorAll('.fl button');a.onclick=()=>mv(-1);b.onclick=()=>mv(1);
+  ul.onkeydown=e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();mv(d)}};
+  ul.onclick=e=>{const o=e.target.closest('[data-k]');if(!o)return;const D=$('obra'),im=D.querySelector('img'),s=o.querySelector('img');im.src=s.src;im.alt=s.alt;D.querySelector('p').textContent=s.alt;D.showModal()};
+});
+$('obra').onclick=e=>{if(e.target.tagName!=='P')$('obra').close()};
+$('est').innerHTML=EST.map(([n,t],i)=>`<li><button type="button" data-est="${i+1}"><span>${n}</span>${t}${fle(1)}</button></li>`).join('');
+
+/* libro: se carga solo cuando alguien lo abre */
+const capa=$('libro-capa'),v=$('v');let fr=null,vuelve=null;
+const dile=m=>{if(fr&&fr.contentWindow)fr.contentWindow.postMessage(m,'*')};
+function abrir(est){
+  v.pause();if(capa.classList.contains('on'))return;
+  vuelve=document.activeElement;capa.inert=false;capa.classList.add('on');document.body.classList.add('fijo');
+  if(!fr){fr=document.createElement('iframe');fr.title='Libro Caravana Gitana';fr.allow='autoplay; fullscreen';fr.src='libro.html'+(est?'#est-'+est:'');fr.onload=()=>fr.focus();capa.append(fr)}
+  else{dile({cg:'abrir',est});fr.focus()}
+  if(location.hash!=='#libro')location.hash='libro';
+}
+function cerrar(){
+  if(!capa.classList.contains('on'))return;
+  dile({cg:'callar'});capa.classList.remove('on');capa.inert=true;document.body.classList.remove('fijo');
+  if(location.hash==='#libro')try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
+  if(vuelve&&vuelve.focus)vuelve.focus({preventScroll:true});
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-libro],[data-est]');if(b)abrir(+b.dataset.est||0)});
+addEventListener('message',e=>{if(!fr||e.source!==fr.contentWindow||!e.data)return;if(e.data.cg==='cerrar')cerrar();if(e.data.cg==='musica')v.pause()});
+v.addEventListener('play',()=>dile({cg:'callar'}));
+addEventListener('hashchange',()=>{location.hash==='#libro'?abrir(0):cerrar()});
+if(location.hash==='#libro')abrir(0);
+}
+</script>
+</body>
+</html>
