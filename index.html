@@ -63,6 +63,7 @@ video{display:block;width:100%;aspect-ratio:16/9;background:var(--bone);box-shad
 .art .in img{max-height:440px;width:auto;height:auto}
 .art h3{font-size:clamp(36px,5.4vw,68px);margin-bottom:22px}
 .art .in p{font-size:clamp(17px,1.5vw,20px)}
+.art .in .fr{font-size:clamp(24px,2.6vw,36px);line-height:1.3;font-style:italic;font-weight:300}
 .art.d .in figure{order:2;justify-self:end}
 .art.d .in{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
 .art figure{margin:0}
@@ -148,15 +149,15 @@ dialog p{text-align:center;margin:0 auto;font-style:italic}
 <section id="artistas"><div class="in"><h2>En esta caravana viajan tres</h2></div></section>
 <section class="art" id="alex"><div class="in">
   <figure><img src="m/p_ax.jpg" loading="lazy" alt="Retrato de Alex Echavarría Montoya con una máscara azul pintada sobre los ojos"><figcaption>Autorretrato con máscara pintada</figcaption></figure>
-  <div><h3>Alex Echavarría Montoya</h3><p>Artista de múltiples facetas: actor de teatro, escultor, pintor y músico. Desarrolló su trabajo en Canarias, España. Talla en madera y hace de su propio rostro una máscara.</p></div>
+  <div><h3>Alex Echavarría Montoya</h3><p>Su nombre artístico es Guacalarte. Artista de múltiples facetas: actor de teatro, escultor, pintor y músico. Desarrolló su trabajo en Canarias, España. Talla en madera y hace de su propio rostro una máscara.</p></div>
 </div><div class="tira" data-a="ax"></div></section>
 <section class="art d" id="lui"><div class="in">
   <figure><img src="m/p_an.jpg" loading="lazy" alt="Retrato de Lui dell Angelo, con boina negra y barba blanca"></figure>
-  <div><h3>Lui dell Angelo</h3><p>Artista polifacético: pintor, escultor y tenor, con estudios en Estados Unidos e Italia. Firma su obra como Angelo Gypsyart. Dibuja y pinta los rostros de la caravana y escribe poemas.</p></div>
+  <div><h3>Lui dell Angelo</h3><p>Se define como un actor con muchas pasiones. Artista polifacético: pintor, escultor y tenor, con estudios en Estados Unidos e Italia. Firma su obra como Angelo Gypsyart. Dibuja y pinta los rostros de la caravana y escribe poemas.</p></div>
 </div><div class="tira" data-a="an"></div></section>
 <section class="art" id="andres"><div class="in">
   <figure><img src="m/p_am.jpg" loading="lazy" alt="Retrato de Andrés Montoya en azul y magenta"></figure>
-  <div><h3>Andrés Montoya</h3><p>Músico, poeta y pintor. Guitarrista, amante profundo del flamenco y del cante jondo. Pinta retratos de músicos y pintores errantes, y figuras en transformación. La bulería que suena en el libro es suya.</p></div>
+  <div><h3>Andrés Montoya</h3><p class="fr">«La felicidad está en la creación.»</p></div>
 </div><div class="tira" data-a="am"></div></section>
 
 <section id="el-libro"><div class="in">
@@ -179,7 +180,7 @@ const $=i=>document.getElementById(i);
 /* obras: archivo, título, ancho y alto */
 const OBRAS={
  ax:['Alex Echavarría Montoya',[['x08','El abrazo',720,900],['x14','Corrida',886,900],['x02','Replegado',720,900],['x07','Dos llamas',720,900],['x09','Dos hombres',740,900],['x11','Cabeza de animal',900,877],['x10','Bestiario',900,337]]],
- an:['Lui dell Angelo',[['leon','El león',731,900],['maria','La María Gitana con el Niño',652,900],['arbol','El hombre árbol',546,900],['a07','La madre y la rueda',657,900],['a08','El padre y la rueda',672,900],['morente','Morente',923,1200],['a04','El patriarca',522,900]]],
+ an:['Lui dell Angelo',[['leon','El león',731,900],['maria','La María Gitana con el Niño',652,900],['arbol','El hombre árbol',546,900],['a07','La madre y la rueda',657,900],['a08','El padre y la rueda',672,900],['morente','Morente',923,1200],['a04','El patriarca',522,900],['l11','Gelem, gelem I',850,900],['l12','Gelem, gelem II',900,896],['l06','La gitana y el caballo',662,900],['l07','La reina',583,900],['l02','La dama de las rosas',518,900],['l05','El velo blanco',659,900],['l01','El guitarrista',686,900],['l03','Guitarra bajo la luna',659,900],['l04','El abuelo y el niño',796,900],['l09','Manos que guardan',513,900],['l10','El vagabundo',519,900]]],
  am:['Andrés Montoya',[['n_bowie1','Bowie I',806,900],['n_gallo1','Gallo',900,858],['n_vangogh','Van Gogh',718,900],['n_atahualpa','Atahualpa',884,900],['n_retrato','Retrato',810,900],['n_mercedes','Mercedes',900,900],['n_judio','El rezo',894,900],['n_bowie2','Bowie II',711,900],['rueda','La bandera gitana',900,665]]]};
 const EST=[['I','Raíz'],['II','La fragua'],['III','Sangre'],['IV','Luna morena'],['V','El cante'],['VI','Compañeros de viaje'],['VII','Plegaria'],['VIII','Metamorfosis'],['IX','Florecer']];
 const fle=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="${d<0?'M20 12H4m7-7-7 7 7 7':'M4 12h16m-7-7 7 7-7 7'}"/></svg>`;
