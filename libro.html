@@ -216,6 +216,12 @@ footer output{min-width:9ch;text-align:center;color:#8d857b;font-style:italic}
   header span{display:none}
 }
 @media (prefers-reduced-motion:reduce){.page img{transition:none}}
+#flip .page img{cursor:zoom-in}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(28,34,40,.94);display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:3vh 3vw;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{max-width:94vw;max-height:86vh;object-fit:contain;box-shadow:0 20px 60px #0008;touch-action:pinch-zoom}
+#lb p{margin:0;color:#e7e2d4;font:italic 15px/1.4 "Source Serif 4",serif;text-align:center;max-width:80ch}
+#lb button{position:absolute;top:14px;right:16px;background:none;border:1px solid #e7e2d466;color:#e7e2d4;border-radius:999px;width:40px;height:40px;font-size:20px;cursor:pointer}
 /* dentro de la página web */
 #volver{background:var(--bone);color:var(--ink);border-color:var(--bone)}
 #volver:hover{background:#fff}
@@ -224,6 +230,8 @@ footer output{min-width:9ch;text-align:center;color:#8d857b;font-style:italic}
 </style>
 </head>
 <body>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Obra ampliada"><button type="button" aria-label="Cerrar">×</button><img alt=""><p></p></div>
+
 <header>
   <button id="volver" type="button">‹ Volver</button><h1>Caravana Gitana</h1><span>Un viaje donde cada corazón es una estación</span>
   <div class="sp"></div>
@@ -800,6 +808,23 @@ document.getElementById('toc').onclick=()=>pf.flip(tocP);
 addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();pf.flipNext()}if(e.key==='ArrowLeft'){e.preventDefault();pf.flipPrev()}});
 book.addEventListener('click',e=>{const li=e.target.closest('[data-go]');if(li){e.stopPropagation();pf.flip(+li.dataset.go)}},true);
 book.addEventListener('keydown',e=>{const li=e.target.closest('[data-go]');if(li&&e.key==='Enter')pf.flip(+li.dataset.go)});
+/* ampliar una obra: toque o clic sobre la imagen; deslizar sobre ella pasa la página */
+(function(){
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),lc=lb.querySelector('p');let last=null,down=null;
+const art=e=>e.target&&e.target.closest&&e.target.closest('#flip .page img');
+function open(im){li.src=im.currentSrc||im.src;li.alt=im.alt;lc.textContent=im.alt||'';last=document.activeElement;lb.classList.add('on');lb.dataset.t=Date.now();lb.querySelector('button').focus()}
+function close(){lb.classList.remove('on');li.removeAttribute('src');if(last&&last.focus)last.focus()}
+lb.addEventListener('click',()=>{if(Date.now()-(+lb.dataset.t||0)>350)close()});
+addEventListener('keydown',e=>{if(lb.classList.contains('on')){if(e.key==='Escape'||e.key==='ArrowLeft'||e.key==='ArrowRight'){e.stopImmediatePropagation();e.preventDefault();close()}}},true);
+['mousedown','touchstart'].forEach(ev=>book.addEventListener(ev,e=>{if(art(e))e.stopPropagation()},{capture:true,passive:true}));
+book.addEventListener('pointerdown',e=>{const im=art(e);down=im?{im,x:e.clientX,y:e.clientY,t:Date.now()}:null},true);
+addEventListener('pointerup',e=>{if(!down)return;const d=down;down=null;const dx=e.clientX-d.x,dy=e.clientY-d.y;
+  if(Math.abs(dx)<10&&Math.abs(dy)<10&&Date.now()-d.t<600)open(d.im);
+  else if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))dx<0?pf.flipNext():pf.flipPrev()},true);
+addEventListener('pointercancel',()=>{down=null},true);
+book.addEventListener('dragstart',e=>{if(art(e))e.preventDefault()},true);
+})();
+
 ['pointerdown','mousedown','touchstart','click'].forEach(ev=>book.addEventListener(ev,e=>{if(e.target.closest&&e.target.closest('a.lnk'))e.stopPropagation()},true));
 const fs=document.getElementById('fs');
 fs.onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch(err){fs.textContent='Pantalla completa no disponible'}};
